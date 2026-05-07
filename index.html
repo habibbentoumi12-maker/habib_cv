@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RED FALCON - Habib Bentoumi</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+    <nav class="nav container">
+        <div class="nav-brand">
+            <img src="RED-FALCON.png"alt="RED FALCON Logo" class="logo">
+            <h1>RED FALCON</h1>
+            <span>By Habib Bentoumi</span>
+        </div>
+        <ul class="nav-menu">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </nav>
+</header>
+
+<!-- HOME SECTION -->
+<section id="home" class="hero">
+    <div class="hero-content">
+        <h2>Welcome to RED FALCON</h2>
+        <p>We craft stunning logos, websites, landing pages and graphic designs that make brands unforgettable.</p>
+        <a href="#portfolio" class="cta-button">See Our Work</a>
+    </div>
+    <div class="hero-graphics">
+        <div class="circle circle1"></div>
+        <div class="circle circle2"></div>
+        <div class="circle circle3"></div>
+    </div>
+</section>
+
+<!-- ABOUT / SERVICES -->
+<section class="about container">
+    <h2 class="section-title">About RED FALCON</h2>
+    <p>RED FALCON is a creative studio founded by Habib Bentoumi. We help brands shine digitally through modern and creative designs. Our expertise includes:</p>
+    <div class="services-grid">
+        <div class="service-item">
+            <i class="fas fa-pencil-ruler"></i>
+            <h3>Logo Design</h3>
+            <p>Memorable logos that reflect your brand identity.</p>
+        </div>
+        <div class="service-item">
+            <i class="fas fa-laptop-code"></i>
+            <h3>Web Development</h3>
+            <p>Responsive and modern websites and landing pages that convert visitors into customers.</p>
+        </div>
+        <div class="service-item">
+            <i class="fas fa-paint-brush"></i>
+            <h3>Graphic Design</h3>
+            <p>Creative designs for social media, branding, and marketing campaigns.</p>
+        </div>
+        <div class="service-item">
+            <i class="fas fa-bullhorn"></i>
+            <h3>Digital Marketing</h3>
+            <p>Visual campaigns and creative assets for social media advertising.</p>
+        </div>
+    </div>
+</section>
+
+<!-- PORTFOLIO SECTION -->
+<section id="portfolio" class="portfolio container">
+    <h2 class="section-title">Portfolio</h2>
+
+    <div class="portfolio-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="logo">Logos</button>
+        <button class="filter-btn" data-filter="web">Websites</button>
+        <button class="filter-btn" data-filter="graphic">Graphics</button>
+    </div>
+
+    <div class="portfolio-grid">
+        <!-- Logos -->
+        <div class="portfolio-item logo">
+            <img src="logo2.PNG" alt="Logo 1">
+            <h3>Brand Logo 1</h3>
+        </div>
+        <div class="portfolio-item logo">
+            <img src="logo3.PNG" alt="Logo 2">
+            <h3>Brand Logo 2</h3>
+        </div>
+
+        <!-- Websites -->
+        
+        </div>
+        <div class="portfolio-item web">
+            <img src="landing page.jpg" alt="Website 2">
+            <h3>Portfolio Landing</h3>
+        </div>
+
+        <!-- Graphics -->
+        <div class="portfolio-item graphic">
+            <img src="design3.PNG" alt="Graphic 1">
+            <h3>Social Media Kit</h3>
+        </div>
+        <div class="portfolio-item graphic">
+            <img src="design1.PNG" alt="Website 1">
+            <h3>Branding Template</h3>
+        <div class="portfolio-item graphic">
+            <img src="design2.PNG" alt="Graphic 2">
+            <h3>Branding Template</h3>
+    </div>
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact container">
+    <h2 class="section-title">Contact Us</h2>
+    <p>Ready to collaborate? Reach out to us via email or social media:</p>
+    <div class="contact-socials">
+        <a href="https://www.instagram.com/red_falconn10?igsh=MXQ2NTY4NHIzYWNvdw==" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+        <a href="https://www.linkedin.com/in/habib-bentoumi-4a6a993b9" target="_blank"><i class="fab fa-linkedin-in"></i> LinkedIn</a>
+        <a href="https://www.facebook.com/share/1EDisTQVgt/?mibextid=wwXIfr" target="_blank"><i class="fab fa-facebook-f"></i> Facebook</a>
+        <a href="tel:0781829465"><i class="fas fa-phone-alt"></i> 0781829465</a>
+        <a href="https://t.me/habibbentoumi" target="_blank"><i class="fab fa-telegram-plane"></i> Telegram</a>
+        <a href="https://github.com/habibbentoumi12-maker" target="_blank">
+            <i class="fab fa-github"></i> GitHub
+          </a>
+    </div>
+    <a href="mailto:habibbentoumi12@gmail.com" class="cta-button">Send Email</a>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p>&copy; 2026 Habib Bentoumi | RED FALCON. All rights reserved.</p>
+</footer>
+
+<!-- JS -->
+<script>
+    // Mobile menu
+    const hamburger = document.querySelector('.hamburger');
+    const navMenu = document.querySelector('.nav-menu');
+    hamburger.addEventListener('click', () => {
+        hamburger.classList.toggle('active');
+        navMenu.classList.toggle('active');
+    });
+    document.querySelectorAll('.nav-menu a').forEach(link => {
+        link.addEventListener('click', () => {
+            hamburger.classList.remove('active');
+            navMenu.classList.remove('active');
+        });
+    });
+
+    // Scroll header
+    window.addEventListener('scroll', () => {
+        document.querySelector('.header').classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Portfolio filter
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    const portfolioItems = document.querySelectorAll('.portfolio-item');
+    filterBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+            filterBtns.forEach(b => b.classList.remove('active'));
+            btn.classList.add('active');
+            const filter = btn.getAttribute('data-filter');
+            portfolioItems.forEach(item => {
+                if(filter === 'all' || item.classList.contains(filter)){
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+    });
+</script>
+
+</body>
+</html>
